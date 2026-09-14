@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://q5gu3mn7m07j"]
+
+[ext_resource type="Script" uid="uid://cd7eku8lnk1sx" path="res://projectile/ball.gd" id="1_8qlmh"]
+[ext_resource type="Texture2D" uid="uid://bwgdeh5774fqg" path="res://projectile/soccerball.png" id="2_4qhmq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jcmg"]
+radius = 37.054016
+
+[node name="Ball" type="RigidBody2D" unique_id=1508624234 groups=["balls"]]
+script = ExtResource("1_8qlmh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=263284511]
+position = Vector2(-3.000001, -13.500002)
+scale = Vector2(0.061999995, 0.060999993)
+texture = ExtResource("2_4qhmq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=433041373]
+shape = SubResource("CircleShape2D_8jcmg")

@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b4oydsvuhahdu"]
+
+[ext_resource type="Script" uid="uid://dcr5d6wbds3v7" path="res://ui/hud.gd" id="1_37p78"]
+[ext_resource type="PackedScene" uid="uid://q5gu3mn7m07j" path="res://projectile/ball.tscn" id="2_276te"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_n2snw"]
+font_size = 45
+
+[node name="hud" type="Control" unique_id=24249519]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_37p78")
+ball_scene = ExtResource("2_276te")
+
+[node name="power" type="Label" parent="." unique_id=1789029526]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 63.0
+text = "power:xxx"
+label_settings = SubResource("LabelSettings_n2snw")
+
+[node name="angle" type="Label" parent="." unique_id=1403752982]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = 60.0
+offset_right = 209.0
+offset_bottom = 123.0
+theme_override_font_sizes/font_size = 45
+text = "angle:xxx"
+
+[node name="balls_left" type="Label" parent="." unique_id=405005877]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = 125.0
+offset_right = 229.0
+offset_bottom = 160.0
+theme_override_font_sizes/font_size = 25
+text = "5"
+
+[node name="instuctions" type="RichTextLabel" parent="." unique_id=391047770]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 495.0
+offset_right = 629.0
+offset_bottom = 639.0
+text = "Space bar : Kick
+W: Angle up
+S: Angle down
+D: Add power
+A: Subtract power"

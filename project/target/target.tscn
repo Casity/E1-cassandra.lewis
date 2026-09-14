@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://47bqn14klvvi"]
+
+[ext_resource type="Texture2D" uid="uid://bj6mghfwrvamt" path="res://target/KaitoTarget.png" id="1_gdpld"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_gdpld"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vdmms"]
+size = Vector2(50, 286)
+
+[node name="target" type="RigidBody2D" unique_id=2009005758]
+physics_material_override = SubResource("PhysicsMaterial_gdpld")
+gravity_scale = 2.744
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=874522647]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_vdmms")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=390885707]
+scale = Vector2(0.08, 0.08)
+texture = ExtResource("1_gdpld")
+flip_h = true
