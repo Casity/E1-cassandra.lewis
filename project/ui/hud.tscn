@@ -47,9 +47,10 @@ text = "5"
 [node name="instuctions" type="RichTextLabel" parent="." unique_id=391047770]
 layout_mode = 0
 offset_left = 6.0
-offset_top = 495.0
+offset_top = 481.0
 offset_right = 629.0
-offset_bottom = 639.0
+offset_bottom = 664.0
+theme_override_font_sizes/normal_font_size = 23
 text = "Space bar : Kick
 W: Angle up
 S: Angle down

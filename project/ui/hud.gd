@@ -10,4 +10,4 @@ extends Control
 func _process(_delta: float) -> void:
 	%power.text = "Power: %d" % cannon.power
 	%balls_left.text = "Balls Left: %d" %cannon.balls_left
-	%angle.text = "Angle: %.2f" %cannon.angle
+	%angle.text = "Angle: %.2f" %cannon.converted_angle
