@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d2mciengdddgu"]
+
+[ext_resource type="Script" uid="uid://b1vlrpt1eij3k" path="res://start_screen/title_screen.gd" id="1_v6p8y"]
+
+[sub_resource type="GDScript" id="GDScript_ak2if"]
+
+[node name="TitleScreen" type="Control" unique_id=949073245]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v6p8y")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=163879167]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 646.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=2045987055]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Kundo Kick"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=1361576091]
+layout_mode = 2
+text = "Start Game"
+script = SubResource("GDScript_ak2if")
+
+[connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]

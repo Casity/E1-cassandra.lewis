@@ -15,3 +15,7 @@ texture = ExtResource("2_23j6s")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=623159685]
 stream = ExtResource("3_q5sb1")
 volume_db = -10.169
+
+[node name="ball_spawn" type="Marker2D" parent="." unique_id=183497231]
+unique_name_in_owner = true
+position = Vector2(48, 136)

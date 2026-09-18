@@ -4157,9 +4157,6 @@ script = SubResource("GDScript_ec1y3")
 position = Vector2(-2752.5, -584.75)
 shape = SubResource("RectangleShape2D_27vo4")
 
-[node name="ball_spawn" type="Marker2D" parent="." unique_id=1787607432]
-position = Vector2(128, 452)
-
 [node name="target" parent="." unique_id=2009005758 instance=ExtResource("3_jmnnc")]
 position = Vector2(1097, 350)
 

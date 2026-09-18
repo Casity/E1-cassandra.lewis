@@ -1,10 +1,8 @@
 extends Control
+
 @export var ball_scene : PackedScene
-
-# Called when the node enters the scene tree for the first time.
-
-
 @export var cannon : Node
+@export var ball_spawn: Marker2D
 
 
 func _process(_delta: float) -> void:
