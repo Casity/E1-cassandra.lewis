@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qk2huftsuuu4"
-path="res://.godot/imported/KundoKick01.png-7043eabf0c13fe72a8ce3ee066279143.ctex"
+uid="uid://dlmxam1r0cs0i"
+path="res://.godot/imported/KundoKick07.png-1679e854380774dc72cc9fc654b73bd0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://main_character/KundoKick01.png"
-dest_files=["res://.godot/imported/KundoKick01.png-7043eabf0c13fe72a8ce3ee066279143.ctex"]
+source_file="res://main_character/KundoKick07.png"
+dest_files=["res://.godot/imported/KundoKick07.png-1679e854380774dc72cc9fc654b73bd0.ctex"]
 
 [params]
 

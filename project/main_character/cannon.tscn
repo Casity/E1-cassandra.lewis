@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dfxb4y8pjysek"]
 
 [ext_resource type="Script" uid="uid://cg33t5chirby" path="res://main_character/cannon.gd" id="1_23j6s"]
-[ext_resource type="Texture2D" uid="uid://qk2huftsuuu4" path="res://main_character/KundoKick01.png" id="2_23j6s"]
+[ext_resource type="Texture2D" uid="uid://dlmxam1r0cs0i" path="res://main_character/KundoKick07.png" id="2_arvxk"]
 [ext_resource type="AudioStream" uid="uid://cq5n68p6juim5" path="res://projectile/soccer_kick.wav" id="3_q5sb1"]
 
 [node name="Cannon" type="Node2D" unique_id=1028905071]
@@ -9,8 +9,8 @@ scale = Vector2(0.5, 0.5)
 script = ExtResource("1_23j6s")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=865652309]
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_23j6s")
+position = Vector2(-2, 0)
+texture = ExtResource("2_arvxk")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=623159685]
 stream = ExtResource("3_q5sb1")

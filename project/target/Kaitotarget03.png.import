@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bj6mghfwrvamt"
-path="res://.godot/imported/KaitoTarget.png-9896ad35f16d23e9b83bdd136ee20101.ctex"
+uid="uid://8s6ruvu8owmo"
+path="res://.godot/imported/Kaitotarget03.png-192894d051e2fed9f3e1dbe945bbadba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://target/KaitoTarget.png"
-dest_files=["res://.godot/imported/KaitoTarget.png-9896ad35f16d23e9b83bdd136ee20101.ctex"]
+source_file="res://target/Kaitotarget03.png"
+dest_files=["res://.godot/imported/Kaitotarget03.png-192894d051e2fed9f3e1dbe945bbadba.ctex"]
 
 [params]
 
