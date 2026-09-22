@@ -3,6 +3,7 @@ extends Control
 
 func _ready() -> void:
 	$TitleAnimationPlayer.play("menu_animation")
+	AudioPlayer._play_level_music()
 
 
 func _on_start_button_pressed() -> void:

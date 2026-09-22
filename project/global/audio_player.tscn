@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bcaymaj2ky4q3"]
+
+[ext_resource type="AudioStream" uid="uid://bb3pj1xwm7v56" path="res://global/kundo_nova_001.ogg" id="1_knfyo"]
+[ext_resource type="Script" uid="uid://bal152q2x13ng" path="res://global/audio_player.gd" id="2_f24de"]
+
+[node name="AudioPlayer" type="AudioStreamPlayer" unique_id=1804223894]
+process_mode = 3
+process_priority = -1
+stream = ExtResource("1_knfyo")
+parameters/looping = true
+script = ExtResource("2_f24de")

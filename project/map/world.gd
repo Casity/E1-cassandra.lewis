@@ -6,7 +6,7 @@ var target_falls := 0
 
 
 func _get_num_of_targets_fallen(fallen):
-	fallen = fallen +1
+	fallen = fallen + 1
 	return fallen
 
 
