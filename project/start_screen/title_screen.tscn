@@ -189,8 +189,6 @@ _data = {
 &"menu_animation": SubResource("Animation_qij00")
 }
 
-[sub_resource type="GDScript" id="GDScript_sncao"]
-
 [node name="TitleScreen" type="Control" unique_id=949073245]
 layout_mode = 3
 anchors_preset = 15
@@ -224,7 +222,6 @@ script = SubResource("GDScript_ak2if")
 
 [node name="TitleAnimationPlayer" type="AnimationPlayer" parent="." unique_id=271440552]
 libraries/ = SubResource("AnimationLibrary_11eoq")
-script = SubResource("GDScript_sncao")
 
 [node name="kaito_kid" type="Sprite2D" parent="." unique_id=1417257201]
 position = Vector2(-48, 418)
