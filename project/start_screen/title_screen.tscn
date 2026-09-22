@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d2mciengdddgu"]
 
 [ext_resource type="Script" uid="uid://b1vlrpt1eij3k" path="res://start_screen/title_screen.gd" id="1_v6p8y"]
+[ext_resource type="Texture2D" uid="uid://crd3rd747b7mr" path="res://map/background.png" id="2_c625o"]
 [ext_resource type="Texture2D" uid="uid://8s6ruvu8owmo" path="res://target/Kaitotarget03.png" id="3_03jbd"]
 [ext_resource type="Texture2D" uid="uid://bwgdeh5774fqg" path="res://projectile/soccerball.png" id="4_nqq3k"]
 [ext_resource type="Texture2D" uid="uid://dlmxam1r0cs0i" path="res://main_character/KundoKick07.png" id="5_qljns"]
@@ -198,6 +199,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_v6p8y")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=837311604]
+position = Vector2(567, 326.99997)
+scale = Vector2(0.16419612, 0.12900624)
+texture = ExtResource("2_c625o")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=163879167]
 layout_mode = 0
