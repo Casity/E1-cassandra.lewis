@@ -21,12 +21,12 @@ As a new player, I want to understand the game through the level design.
 
 Assests made by me:
 
-kundo_nova_001.ogg
-soccer_kick.wav
-KundoKick07.png
-Kaitotarget03.png
-background.png
-floor.png
+kundo_nova_001.ogg                
+soccer_kick.wav                  
+KundoKick07.png                   
+Kaitotarget03.png                     
+background.png                   
+floor.png            
 soccerball.png
 
 ## Self-Evaluation
