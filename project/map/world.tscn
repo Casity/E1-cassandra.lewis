@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://47bqn14klvvi" path="res://target/target.tscn" id="3_jmnnc"]
 [ext_resource type="Texture2D" uid="uid://crd3rd747b7mr" path="res://map/background.png" id="3_twcfv"]
 [ext_resource type="PackedScene" uid="uid://b4oydsvuhahdu" path="res://ui/hud.tscn" id="5_itpjv"]
+[ext_resource type="PackedScene" uid="uid://6lanagwvatm8" path="res://ui/results_popup.tscn" id="7_twcfv"]
+[ext_resource type="Script" uid="uid://bohtihd25c8k" path="res://ui/result_animation_player.gd" id="8_jmnnc"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ec1y3"]
 
@@ -4125,6 +4127,42 @@ script/source = "extends Area2D
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_27vo4"]
 size = Vector2(1146, 1100.5)
 
+[sub_resource type="Animation" id="Animation_jmnnc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("results_popup:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -400)]
+}
+
+[sub_resource type="Animation" id="Animation_twcfv"]
+resource_name = "new_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("results_popup:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.96666664),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -400), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jmnnc"]
+_data = {
+&"RESET": SubResource("Animation_jmnnc"),
+&"move_down": SubResource("Animation_twcfv")
+}
+
 [node name="World" type="Node2D" unique_id=1185894907]
 script = ExtResource("1_ec1y3")
 
@@ -4143,6 +4181,7 @@ texture = ExtResource("3_twcfv")
 [node name="Cannon" parent="." unique_id=1028905071 instance=ExtResource("2_twcfv")]
 position = Vector2(83, 372)
 scale = Vector2(0.7, 0.7)
+balls_left = 5
 
 [node name="hud" parent="." unique_id=24249519 node_paths=PackedStringArray("cannon") instance=ExtResource("5_itpjv")]
 z_index = 2
@@ -4163,5 +4202,15 @@ position = Vector2(1097, 350)
 [node name="target2" parent="." unique_id=1861969370 instance=ExtResource("3_jmnnc")]
 position = Vector2(536, 353)
 
+[node name="results_popup" parent="." unique_id=1776471879 node_paths=PackedStringArray("cannon") instance=ExtResource("7_twcfv")]
+process_mode = 3
+cannon = NodePath("../Cannon")
+
+[node name="ResultAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1395068521]
+process_mode = 3
+libraries/ = SubResource("AnimationLibrary_jmnnc")
+script = ExtResource("8_jmnnc")
+
+[connection signal="game_over" from="." to="ResultAnimationPlayer" method="_on_world_game_over"]
+[connection signal="game_lost" from="Cannon" to="." method="_on_cannon_game_lost"]
 [connection signal="body_exited" from="Bounds" to="." method="_on_bounds_body_exited"]
-[connection signal="body_exited" from="Bounds" to="Bounds" method="_on_body_exited"]

@@ -19,3 +19,10 @@ volume_db = -10.169
 [node name="ball_spawn" type="Marker2D" parent="." unique_id=183497231]
 unique_name_in_owner = true
 position = Vector2(48, 136)
+
+[node name="Timer" type="Timer" parent="." unique_id=1309999386]
+unique_name_in_owner = true
+process_callback = 0
+wait_time = 5.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

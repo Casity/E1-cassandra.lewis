@@ -7,7 +7,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vdmms"]
 size = Vector2(50, 286)
 
-[node name="target" type="RigidBody2D" unique_id=2009005758]
+[node name="target" type="RigidBody2D" unique_id=2009005758 groups=["targets"]]
 physics_material_override = SubResource("PhysicsMaterial_gdpld")
 gravity_scale = 2.744
 

@@ -1,5 +1,7 @@
 class_name Cannon extends Node2D
 
+signal game_lost
+
 @export var balls_left:= 5
 
 var power := 500.0
@@ -10,6 +12,7 @@ var max_angle:= -TAU/4
 var min_angle:=-0
 var converted_angle = rad_to_deg(angle)*-1
 var can_fire = true
+var result : = "You Win!"
 
 
 func get_num_of_balls(balls):
@@ -47,7 +50,8 @@ func _physics_process(_delta: float) -> void:
 				fire()
 	if can_fire == true:
 		if balls_left == 0:
-			get_tree().quit()
+			can_fire = false
+			%Timer.start()
 
 
 func _on_ball_stoped():
@@ -62,3 +66,9 @@ func fire():
 	ball.global_position = %ball_spawn.global_position
 	ball.apply_impulse(Vector2(1,0).rotated(angle) * power)
 	can_fire = false
+
+
+func _on_timer_timeout() -> void:
+	result = "You Lose!"
+	game_lost.emit()
+	get_tree().paused = true

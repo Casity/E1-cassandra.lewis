@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://6lanagwvatm8"]
+
+[ext_resource type="Script" uid="uid://cu6w5lja3dhmw" path="res://ui/results_popup.gd" id="1_snbax"]
+[ext_resource type="Texture2D" uid="uid://c2ke6gpxbopo0" path="res://icon.svg" id="2_vtuvv"]
+
+[node name="results_popup" type="Control" unique_id=1776471879]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -400.0
+offset_bottom = -399.9983
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_snbax")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=225903233]
+self_modulate = Color(14.662798, 14.662798, 14.662797, 1)
+position = Vector2(577, 241)
+scale = Vector2(3.84375, 1.4843749)
+texture = ExtResource("2_vtuvv")
+
+[node name="MenuButton" type="Button" parent="." unique_id=791556383]
+layout_mode = 0
+offset_left = 366.0
+offset_top = 287.0
+offset_right = 795.0
+offset_bottom = 318.0
+text = "Menu"
+
+[node name="results" type="Label" parent="." unique_id=619257137]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 366.0
+offset_top = 190.0
+offset_right = 795.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 49
+text = "Results!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]

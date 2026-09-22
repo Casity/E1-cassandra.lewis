@@ -1,8 +1,194 @@
 [gd_scene format=3 uid="uid://d2mciengdddgu"]
 
 [ext_resource type="Script" uid="uid://b1vlrpt1eij3k" path="res://start_screen/title_screen.gd" id="1_v6p8y"]
+[ext_resource type="Texture2D" uid="uid://8s6ruvu8owmo" path="res://target/Kaitotarget03.png" id="3_03jbd"]
+[ext_resource type="Texture2D" uid="uid://bwgdeh5774fqg" path="res://projectile/soccerball.png" id="4_nqq3k"]
+[ext_resource type="Texture2D" uid="uid://dlmxam1r0cs0i" path="res://main_character/KundoKick07.png" id="5_qljns"]
 
 [sub_resource type="GDScript" id="GDScript_ak2if"]
+
+[sub_resource type="Animation" id="Animation_v4avm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("kaito_kid:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-48, 418)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("kaito_kid:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ball:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-272, 777)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("jimmy_kundo:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-506, 909.00006)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("jimmy_kundo:flip_v")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("jimmy_kundo:flip_h")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("jimmy_kundo:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.8933333, 0.9245283)]
+}
+
+[sub_resource type="Animation" id="Animation_qij00"]
+resource_name = "menu_animation"
+length = 13.033334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("kaito_kid:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5666667, 3.0666666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 700), Vector2(600, 300), Vector2(1500, 800)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("kaito_kid:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.1, 0.70000005, 1.5333333, 2.2333333, 2.9333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 6.283185307179586, -6.283185307179586, 6.2831855, -6.283185307179586]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ball:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3.4666667, 4.266667, 4.9666667, 5.5, 6.0666666, 6.366667, 6.7, 7.1666665, 7.5333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-272, 777), Vector2(300, 200), Vector2(400, 300), Vector2(500, 400), Vector2(700, 500), Vector2(600, 200), Vector2(300, 200), Vector2(413.33368, 285.00024), Vector2(800, 700)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("jimmy_kundo:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(7.8333335, 9.033334, 12.766666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-506, 909.00006), Vector2(600, 300), Vector2(1300, 800)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("jimmy_kundo:flip_v")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(8.6, 9.066667, 9.6, 10.166667, 10.666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("jimmy_kundo:flip_h")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(8.833333, 9.433333, 9.966666, 10.533334, 11),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("jimmy_kundo:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(9.166667, 9.7, 10.233334, 10.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1.036), Vector2(1, 1.036), Vector2(1, 1.036), Vector2(1, 1.036)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_11eoq"]
+_data = {
+&"RESET": SubResource("Animation_v4avm"),
+&"menu_animation": SubResource("Animation_qij00")
+}
+
+[sub_resource type="GDScript" id="GDScript_sncao"]
 
 [node name="TitleScreen" type="Control" unique_id=949073245]
 layout_mode = 3
@@ -30,4 +216,25 @@ layout_mode = 2
 text = "Start Game"
 script = SubResource("GDScript_ak2if")
 
+[node name="TitleAnimationPlayer" type="AnimationPlayer" parent="." unique_id=271440552]
+libraries/ = SubResource("AnimationLibrary_11eoq")
+script = SubResource("GDScript_sncao")
+
+[node name="kaito_kid" type="Sprite2D" parent="." unique_id=1417257201]
+position = Vector2(-48, 418)
+scale = Vector2(1.25, 1.1360424)
+texture = ExtResource("3_03jbd")
+
+[node name="ball" type="Sprite2D" parent="." unique_id=2133840851]
+position = Vector2(-272, 777)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4_nqq3k")
+
+[node name="jimmy_kundo" type="Sprite2D" parent="." unique_id=2010095851]
+position = Vector2(-506, 909.00006)
+scale = Vector2(0.8933333, 0.9245283)
+texture = ExtResource("5_qljns")
+
 [connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="animation_finished" from="TitleAnimationPlayer" to="." method="_on_title_animation_player_animation_finished"]
+[connection signal="animation_finished" from="TitleAnimationPlayer" to="TitleAnimationPlayer" method="_on_animation_finished"]
