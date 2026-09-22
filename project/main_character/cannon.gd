@@ -71,4 +71,4 @@ func fire():
 func _on_timer_timeout() -> void:
 	result = "You Lose!"
 	game_lost.emit()
-	get_tree().paused = true
+	get_tree().paused = false

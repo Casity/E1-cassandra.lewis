@@ -4,6 +4,7 @@ extends Control
 func _ready() -> void:
 	$TitleAnimationPlayer.play("menu_animation")
 	AudioPlayer._play_level_music()
+	get_tree().paused = false
 
 
 func _on_start_button_pressed() -> void:
